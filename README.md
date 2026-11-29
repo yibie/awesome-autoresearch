@@ -61,7 +61,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 
 ## Current coverage
 
-- [Scientific Research](categories/scientific-research.md) — 144 entries
+- [Scientific Research](categories/scientific-research.md) — 145 entries
 - [Software / Systems Optimization](categories/software-systems-optimization.md) — 85 entries
 - [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 56 entries
 - [Finance / Trading](categories/finance-trading.md) — 40 entries
@@ -69,7 +69,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Knowledge Base / RAG Preparation](categories/knowledge-base-rag-preparation.md) — 3 entries
 - [Market Research](categories/market-research.md) — 0 entries
 - [Workflow Automation](categories/workflow-automation.md) — 4 entries
-- [Infra / Skills / Forks](categories/infra-skills-forks.md) — 191 entries
+- [Infra / Skills / Forks](categories/infra-skills-forks.md) — 192 entries
 - [Content Research](categories/content-research.md) — 1 entry
 - [Marketing & GTM](categories/marketing-gtm.md) — 5 entries
 - [Related Practices / Discussions](categories/related-practices-discussions.md) — 187 entries
@@ -247,6 +247,7 @@ Source file: [`categories/scientific-research.md`](categories/scientific-researc
 - [LabClaw](https://github.com/wu-yc/LabClaw) - Operating layer: dry-lab reasoning and protocol composition for the Stanford-Princeton AI co-scientist work, built to close the loop with wet-lab automation rather than stop at a report.
 - [K-Dense BYOK](https://github.com/K-Dense-AI/k-dense-byok) - Desktop app: a research assistant that runs on your own machine against the accounts and API keys you supply, the opposite arrangement from the hosted co-scientists elsewhere in this list.
 - [SwarmRSI](https://github.com/EvoScientist/SwarmRSI) - Swarm research: agents propose hypotheses, run real experiments and write every outcome including failures into a shared graph later agents inherit - and the results table keeps the row where it loses, a 45.5 gold-medal rate against a 77.3 baseline.
+- [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Autonomous data science: an agentic model that carries a dataset and a question through the analysis end to end, from Renmin University and Tsinghua, at 1,722 files.
 
 ### Software / Systems Optimization
 
@@ -663,6 +664,7 @@ Source file: [`categories/infra-skills-forks.md`](categories/infra-skills-forks.
 - [Reef](https://github.com/Human-Agent-Society/reef) - Infrastructure: an open-source layer for continually self-improving agents, aimed at the part that has to persist between runs rather than at the loop itself.
 - [Raven](https://github.com/EverMind-AI/Raven) - Harness of harnesses: a persistent self-evolving multi-agent system with a paper behind it (arXiv 2609.33439), built for runs that keep going rather than sessions that end.
 - [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Skills: a 2,780-file library that turns a general agent into a scientific one, renamed from a single-agent title to work across several.
+- [Hyperresearch](https://github.com/jordan-gibbs/hyperresearch) - Pipeline: one command turns Claude Code, or OpenAI Codex, into a deep research agent, installed as a skill rather than run as a separate application.
 
 ### Content Research
 
