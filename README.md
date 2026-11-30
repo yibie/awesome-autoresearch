@@ -61,8 +61,8 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 
 ## Current coverage
 
-- [Scientific Research](categories/scientific-research.md) — 145 entries
-- [Software / Systems Optimization](categories/software-systems-optimization.md) — 85 entries
+- [Scientific Research](categories/scientific-research.md) — 147 entries
+- [Software / Systems Optimization](categories/software-systems-optimization.md) — 86 entries
 - [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 56 entries
 - [Finance / Trading](categories/finance-trading.md) — 40 entries
 - [Personal Knowledge / Humanities](categories/personal-knowledge-humanities.md) — 2 entries
@@ -248,6 +248,8 @@ Source file: [`categories/scientific-research.md`](categories/scientific-researc
 - [K-Dense BYOK](https://github.com/K-Dense-AI/k-dense-byok) - Desktop app: a research assistant that runs on your own machine against the accounts and API keys you supply, the opposite arrangement from the hosted co-scientists elsewhere in this list.
 - [SwarmRSI](https://github.com/EvoScientist/SwarmRSI) - Swarm research: agents propose hypotheses, run real experiments and write every outcome including failures into a shared graph later agents inherit - and the results table keeps the row where it loses, a 45.5 gold-medal rate against a 77.3 baseline.
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Autonomous data science: an agentic model that carries a dataset and a question through the analysis end to end, from Renmin University and Tsinghua, at 1,722 files.
+- [Auto Deep Researcher 24x7](https://github.com/Xiangyue-Zhang/auto-deep-researcher-24x7) - Overnight experiments: an agent that runs deep learning experiments through the night and reports back, published with documentation in four languages.
+- [freephdlabor](https://github.com/ltjed/freephdlabor) - Multi-agent research: personalised systems that carry out research tasks on your behalf, with a paper behind it (arXiv 2510.15624).
 
 ### Software / Systems Optimization
 
@@ -338,6 +340,7 @@ Source file: [`categories/software-systems-optimization.md`](categories/software
 - [ResearchBoost-Agent](https://github.com/DAGroup-PKU/ResearchBoost-Agent) - Training speedups: an agent that makes AI training code faster and keeps only the speedups a frozen judge verifies, so the measurement is fixed before any editing starts.
 - [Atrex Kernel Agent](https://github.com/alibaba/atrex-kernel-agent) - GPU kernels: coding agents propose candidates while a supervisor verifies correctness and performance before any improvement is promoted, with agents, workspaces and evaluation all replaceable through a plugin layer.
 - [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution) - Prompt evolution: DSPy and GEPA mutate the agent's text, evaluate the results and select the survivors, entirely through API calls with no GPU training anywhere in the loop.
+- [AntOmniEvo](https://github.com/ant-research/AntOmniEvo) - Auto-evolution: you declare which parts of a system are tunable, and those parts are a real directory of files - an agent's skill file among them - which the framework then evolves on its own.
 
 ### Evaluation / Red Teaming
 
