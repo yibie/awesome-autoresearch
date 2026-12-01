@@ -62,7 +62,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 ## Current coverage
 
 - [Scientific Research](categories/scientific-research.md) — 147 entries
-- [Software / Systems Optimization](categories/software-systems-optimization.md) — 86 entries
+- [Software / Systems Optimization](categories/software-systems-optimization.md) — 87 entries
 - [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 56 entries
 - [Finance / Trading](categories/finance-trading.md) — 40 entries
 - [Personal Knowledge / Humanities](categories/personal-knowledge-humanities.md) — 2 entries
@@ -341,6 +341,7 @@ Source file: [`categories/software-systems-optimization.md`](categories/software
 - [Atrex Kernel Agent](https://github.com/alibaba/atrex-kernel-agent) - GPU kernels: coding agents propose candidates while a supervisor verifies correctness and performance before any improvement is promoted, with agents, workspaces and evaluation all replaceable through a plugin layer.
 - [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution) - Prompt evolution: DSPy and GEPA mutate the agent's text, evaluate the results and select the survivors, entirely through API calls with no GPU training anywhere in the loop.
 - [AntOmniEvo](https://github.com/ant-research/AntOmniEvo) - Auto-evolution: you declare which parts of a system are tunable, and those parts are a real directory of files - an agent's skill file among them - which the framework then evolves on its own.
+- [Agentic Algorithm Engineering](https://github.com/CHSZLab/AgenticAlgorithmEngineering) - Methodology: agents optimise code by stating falsifiable hypotheses, and every kept change is checked against the original output rather than against a speedup number alone.
 
 ### Evaluation / Red Teaming
 
