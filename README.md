@@ -61,18 +61,18 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 
 ## Current coverage
 
-- [Scientific Research](categories/scientific-research.md) — 147 entries
-- [Software / Systems Optimization](categories/software-systems-optimization.md) — 87 entries
-- [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 56 entries
+- [Scientific Research](categories/scientific-research.md) — 146 entries
+- [Software / Systems Optimization](categories/software-systems-optimization.md) — 90 entries
+- [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 58 entries
 - [Finance / Trading](categories/finance-trading.md) — 40 entries
 - [Personal Knowledge / Humanities](categories/personal-knowledge-humanities.md) — 2 entries
 - [Knowledge Base / RAG Preparation](categories/knowledge-base-rag-preparation.md) — 3 entries
 - [Market Research](categories/market-research.md) — 0 entries
-- [Workflow Automation](categories/workflow-automation.md) — 4 entries
-- [Infra / Skills / Forks](categories/infra-skills-forks.md) — 192 entries
+- [Workflow Automation](categories/workflow-automation.md) — 5 entries
+- [Infra / Skills / Forks](categories/infra-skills-forks.md) — 193 entries
 - [Content Research](categories/content-research.md) — 1 entry
 - [Marketing & GTM](categories/marketing-gtm.md) — 5 entries
-- [Related Practices / Discussions](categories/related-practices-discussions.md) — 187 entries
+- [Related Practices / Discussions](categories/related-practices-discussions.md) — 188 entries
 
 ### Open categories still being seeded
 
@@ -230,7 +230,6 @@ Source file: [`categories/scientific-research.md`](categories/scientific-researc
 - [AutoNumerics](https://github.com/Daviddjddu/Autonumerics) - Scientific computing: runs a Formulator→Planner→Coder/Critic loop that designs classical PDE solvers from a natural-language brief, measures residual error, keeps only verified solvers, and sets the lowest CodePDE error on all five tasks.
 - [AWS sample: AI Researcher](https://github.com/aws-samples/sample-aws-autoresearch) - Autonomous researcher: runs hypothesize, experiment, learn, repeat on AWS thousands of times, keeps a compounding LLM wiki as its memory, powers GPU workers on and off itself, and hands back the full reasoning trail beside the answer.
 - [Auditable Scientist](https://github.com/RadiantAILabs/auditable-scientist) - Rebuild: reproduces Sakana's Agentic Scientist as a graph where every model call runs as its own session, so a finished paper can be traced back through the calls that produced it.
-- [AI Researcher](https://github.com/aws-samples/sample-aws-autoresearch) - AWS sample: runs hypothesize, experiment, learn, repeat in a tight loop on Bedrock, keeps a compounding wiki as its memory, powers a GPU worker on and off per experiment, and streams the reasoning trail to a web app.
 - [PaperTeam](https://github.com/JiahongXu88/PaperTeam) - Writing workbench: searches real literature, grounds each claim in verified evidence, revises a manuscript comment by comment without breaking facts or citations, and says plainly when a decision belongs to the author.
 - [trackinizer](https://github.com/rekursiv-ai/trackinizer) - Epistemics: a database of efforts, beliefs and findings for both agents and people, organised as a graph where a belief can be inspected next to the artefacts and open issues that support it.
 - [weight-space programming](https://github.com/csinva/weight-space-programming-autoresearch) - Paper repository: an agent builds an interpretable model by writing its weights rather than training them, with the prompts and the full logs of every run published alongside the paper.
@@ -342,6 +341,9 @@ Source file: [`categories/software-systems-optimization.md`](categories/software
 - [Hermes Agent Self-Evolution](https://github.com/NousResearch/hermes-agent-self-evolution) - Prompt evolution: DSPy and GEPA mutate the agent's text, evaluate the results and select the survivors, entirely through API calls with no GPU training anywhere in the loop.
 - [AntOmniEvo](https://github.com/ant-research/AntOmniEvo) - Auto-evolution: you declare which parts of a system are tunable, and those parts are a real directory of files - an agent's skill file among them - which the framework then evolves on its own.
 - [Agentic Algorithm Engineering](https://github.com/CHSZLab/AgenticAlgorithmEngineering) - Methodology: agents optimise code by stating falsifiable hypotheses, and every kept change is checked against the original output rather than against a speedup number alone.
+- [pareto-infer](https://github.com/ToprakG/pareto-infer) - LLM inference optimization: a supervisor benchmarks one agent change at a time against a frozen workload plus quality gate and keeps only non-dominated configurations, taking Gemma 4 31B from 313.9 to 453.3 output tokens/s with three of eleven experiments retained.
+- [dgx-station-autoresearch](https://github.com/tobi/dgx-station-autoresearch) - Single-machine inference optimization: a documented 78-run campaign kept 22 changes and discarded 43 while lifting decode throughput from 47.7 to 458.8 tok/s on one DGX Station GB300, and the kept history records which kernels turned out not to be worth retrying.
+- [AlgoPilot](https://github.com/guoxun/AlgoPilot) - Search/ads/rec algorithm iteration: ports Karpathy's ratchet loop to a fixed evaluation rig driven by `program.md` plus a `domains/` contract, then adds a delivery gate that measures how much offline AUC gain actually survives into simulated online results.
 
 ### Evaluation / Red Teaming
 
@@ -403,6 +405,8 @@ Source file: [`categories/evaluation-red-teaming.md`](categories/evaluation-red-
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Skill evaluation: runs quality checks, then compares task results with and without a skill so its actual effect is measured rather than assumed, with a CI template to catch problems before merge.
 - [UAEF](https://github.com/awslabs/uaef) - Evaluation framework: framework-agnostic agent quality measurement that plugs into LangGraph, LangChain, Bedrock, Langfuse, Strands, AgentCore or a custom platform - from AWS, and pointedly not restricted to AWS.
 - [Formal Verification RSI](https://github.com/sahibzada-allahyar/Formal-Verification-RSI) - Safety: pairs Lean verification with recursive self-improvement, on the argument that an improvement loop which can cheat by reward hacking has not been verified at all.
+- [Game Autoresearch Bench](https://github.com/gameautoresearch/gameautoresearch.github.io) - Agent research benchmark: gives an agent twenty-four hours and one H100 to build and train a game-playing policy from simulator docs alone across seven games, then grades it on isolated fresh cases so the compute budget, not the write-up, is what gets compared.
+- [Neon vs Opus on Karpathy's autoresearch](https://github.com/harris-nyc/neon-autoresearch) - Model comparison: gives two frontier models ten hours each on the same autoresearch task, keeps a change only when it beats the running best by more than seed noise, then retrains the winners on held-out data, where Gemini 4 Neon reached 0.9573 test bits per byte against Karpathy's 0.9940.
 
 ### Finance / Trading
 
@@ -472,6 +476,7 @@ Source file: [`categories/workflow-automation.md`](categories/workflow-automatio
 - [Trip Optimizer Pro](https://github.com/michaelpersonal/trip-optimizer) - Travel planning workflow automation: applies the autoresearch pattern to itinerary generation by researching destinations, scoring multi-day plans, and keeping only itinerary mutations that improve a weighted travel-quality score.
 - [Autoresearch for Software Development](https://github.com/smallnest/autoresearch) - Software delivery automation: adapts autoresearch to GitHub Issues by rotating agents through implement → review → fix loops, then auto-merging only issues that clear a score gate plus build, lint, and test checks.
 - [autobrowse](https://skills.sh/browserbase/skills/autobrowse) - Browser workflow automation: applies an autoresearch loop to browser tasks by iterating on `strategy.md`, replaying tasks with Browserbase, and graduating only reliable workflows into reusable Claude Code skills.
+- [PostHog Autoresearch](https://github.com/PostHog/posthog/tree/master/products/autoresearch) - Product analytics: runs a Karpathy-style loop where an agent proposes one feature set plus model spec per iteration, a holdout AUC decides keep or revert, and only a promoted champion model is then scored across the population and written back as prediction events.
 
 ### Infra / Skills / Forks
 
@@ -669,6 +674,7 @@ Source file: [`categories/infra-skills-forks.md`](categories/infra-skills-forks.
 - [Raven](https://github.com/EverMind-AI/Raven) - Harness of harnesses: a persistent self-evolving multi-agent system with a paper behind it (arXiv 2609.33439), built for runs that keep going rather than sessions that end.
 - [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Skills: a 2,780-file library that turns a general agent into a scientific one, renamed from a single-agent title to work across several.
 - [Hyperresearch](https://github.com/jordan-gibbs/hyperresearch) - Pipeline: one command turns Claude Code, or OpenAI Codex, into a deep research agent, installed as a skill rather than run as a separate application.
+- [Weaponized Curiosity](https://github.com/AyushRajSinghParihar/weaponized-curiosity) - Agent skill: adds an autoresearch mode to a research skill where a target metric, a fixed evaluator and trial limits are declared up front and each measured change is kept or reverted.
 
 ### Content Research
 
@@ -905,6 +911,7 @@ Source file: [`categories/related-practices-discussions.md`](categories/related-
 - [Agents Collab](https://github.com/jaredchu/agents-collab) - Collaboration skill: configures models to collaborate and review independently, and publishes the lab notebook of how the skill came about alongside it, described as an experimental pre-release from a Codex-led pilot with no versioned release.
 - [Ratel](https://github.com/ratel-ai/ratel) - Self-improvement layer: shows what an agent gets wrong and what to change about it, running on your own infrastructure rather than as a hosted service.
 - [Awesome Agent Evolution](https://github.com/EvoMap/awesome-agent-evolution) - Directory: self-evolution, memory systems and autonomous self-improvement organised behind a taxonomy, which is the part most lists of this kind skip.
+- [Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours](https://news.ycombinator.com/item?id=50718595) - Hacker News: a hosted platform for autoresearch agents whose founder reports lifting Opus 5.5 from 43.8 to 46.6 on PostTrainBench and winning 83% of head-to-head runs against Claude Code.
 
 ## Submission format
 
