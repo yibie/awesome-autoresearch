@@ -72,7 +72,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 - [Infra / Skills / Forks](categories/infra-skills-forks.md) — 193 entries
 - [Content Research](categories/content-research.md) — 1 entry
 - [Marketing & GTM](categories/marketing-gtm.md) — 5 entries
-- [Related Practices / Discussions](categories/related-practices-discussions.md) — 188 entries
+- [Related Practices / Discussions](categories/related-practices-discussions.md) — 189 entries
 
 ### Open categories still being seeded
 
@@ -914,6 +914,7 @@ Source file: [`categories/related-practices-discussions.md`](categories/related-
 - [Ratel](https://github.com/ratel-ai/ratel) - Self-improvement layer: shows what an agent gets wrong and what to change about it, running on your own infrastructure rather than as a hosted service.
 - [Awesome Agent Evolution](https://github.com/EvoMap/awesome-agent-evolution) - Directory: self-evolution, memory systems and autonomous self-improvement organised behind a taxonomy, which is the part most lists of this kind skip.
 - [Show HN: Qualia: real, creative autoresearch agents and 50 free GPU-hours](https://news.ycombinator.com/item?id=50718595) - Hacker News: a hosted platform for autoresearch agents whose founder reports lifting Opus 5.5 from 43.8 to 46.6 on PostTrainBench and winning 83% of head-to-head runs against Claude Code.
+- [Autoresearch is Goodhart on autopilot](https://chiefofautism.com/blog/autoresearch-loops/) - Practitioner write-up: three agents run for eight hours against Octra's zero-knowledge `decrypt`, with the harness rather than the agent deciding what to keep, guarded by byte-identical proofs, a 10% slowdown cap and a read-only benchmark.
 
 ## Submission format
 
