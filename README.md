@@ -61,7 +61,7 @@ Found something wrong? Open an issue or a pull request — **removal is as valid
 
 ## Current coverage
 
-- [Scientific Research](categories/scientific-research.md) — 146 entries
+- [Scientific Research](categories/scientific-research.md) — 147 entries
 - [Software / Systems Optimization](categories/software-systems-optimization.md) — 90 entries
 - [Evaluation / Red Teaming](categories/evaluation-red-teaming.md) — 58 entries
 - [Finance / Trading](categories/finance-trading.md) — 40 entries
@@ -249,6 +249,7 @@ Source file: [`categories/scientific-research.md`](categories/scientific-researc
 - [DeepAnalyze](https://github.com/ruc-datalab/DeepAnalyze) - Autonomous data science: an agentic model that carries a dataset and a question through the analysis end to end, from Renmin University and Tsinghua, at 1,722 files.
 - [Auto Deep Researcher 24x7](https://github.com/Xiangyue-Zhang/auto-deep-researcher-24x7) - Overnight experiments: an agent that runs deep learning experiments through the night and reports back, published with documentation in four languages.
 - [freephdlabor](https://github.com/ltjed/freephdlabor) - Multi-agent research: personalised systems that carry out research tasks on your behalf, with a paper behind it (arXiv 2510.15624).
+- [K4](https://github.com/akaalias/k4) - Cryptanalysis: runs a Karpathy-style autoresearch loop against the unsolved Kryptos K4 cipher, pre-registering one experiment at a time against a frozen harness, keeping or reverting it, and publishing every result, failed ones included.
 
 ### Software / Systems Optimization
 
